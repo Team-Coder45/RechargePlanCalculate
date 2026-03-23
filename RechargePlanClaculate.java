@@ -101,5 +101,6 @@ public class RechargePlanClaculate {
                 up.printFinalCost();
             }
         }
+        System.out.println("Jaga Bedhua peleipua");
     }
 }
